@@ -1,0 +1,2 @@
+YOLOv8s-seg pretrained weights by Ultralytics. https://github.com/ultralytics/assets/releases
+https://github.com/ultralytics/ultralytics

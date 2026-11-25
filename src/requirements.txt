@@ -1,0 +1,10 @@
+ultralytics==8.4.216
+torch>=2.5
+opencv-python>=4.9,<5
+numpy>=1.26,<3
+Pillow>=10
+PyYAML>=6
+imageio-ffmpeg>=0.5
+tqdm>=4.66
+pyserial>=3.5
+lap>=0.5.12

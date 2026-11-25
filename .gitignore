@@ -1,0 +1,38 @@
+# Local environments, outputs, and extracted datasets
+.venv/
+venv/
+runs/
+data/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.cache/
+
+# Private recordings and machine-specific files
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+person_checked.yaml
+person_checked.audit.json
+board_checked.yaml
+
+# Credentials and private keys
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+
+# Only the reviewed data archives and initial model belong in this repository
+*.zip
+!person_data.zip
+!board_data.zip
+*.pt
+!yolov8s-seg.pt
