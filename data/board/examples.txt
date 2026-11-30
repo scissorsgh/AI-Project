@@ -1,0 +1,8 @@
+examples.jpg is a contact sheet of these dataset images. Credits and licenses are in the source manifests.
+math_train_0000
+photo_0_00
+photo_2_00
+photo_5_00
+photo_6_00
+photo_8_00
+photo_7_00

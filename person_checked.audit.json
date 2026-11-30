@@ -1,0 +1,20 @@
+{
+  "train": {
+    "images": 320,
+    "positive_images": 280,
+    "instances": 286,
+    "groups": 312
+  },
+  "val": {
+    "images": 48,
+    "positive_images": 42,
+    "instances": 42,
+    "groups": 47
+  },
+  "test": {
+    "images": 48,
+    "positive_images": 42,
+    "instances": 42,
+    "groups": 48
+  }
+}

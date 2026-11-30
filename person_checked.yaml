@@ -1,0 +1,6 @@
+path: /workspace/lecture_ai_final/data/person
+names:
+  0: person
+train: images/train
+val: images/val
+test: images/test

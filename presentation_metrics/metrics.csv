@@ -1,0 +1,15 @@
+﻿task,validation_set,model,metric,value
+person,val,baseline,mask_map50_95,0.8022624899474702
+person,val,baseline,mask_map50,0.9576799327010067
+person,val,baseline,mask_mean_recall,0.8936305890722206
+person,val,fine_tuned,mask_map50_95,0.7178738999988012
+person,val,fine_tuned,mask_map50,0.917806116735608
+person,val,fine_tuned,mask_mean_recall,0.8095238095238095
+board,mathwriting,flat_fill,masked_mae,0.04435922870615538
+board,mathwriting,trained,masked_mae,0.04471874169532959
+board,mathwriting,flat_fill,edge_mae,0.22657337560575347
+board,mathwriting,trained,edge_mae,0.22893756799387852
+board,photo,flat_fill,masked_mae,0.03153591990872264
+board,photo,trained,masked_mae,0.09215485677941096
+board,photo,flat_fill,edge_mae,0.21878245080118233
+board,photo,trained,edge_mae,0.17531872480100083
